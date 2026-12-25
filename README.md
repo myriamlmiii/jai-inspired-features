@@ -274,15 +274,11 @@ These small complexity-focused decisions helped us understand why some debugging
 7. Murphy, J. (mCoding). (2021). "Python Memory Management and Tips." YouTube.  
    https://www.youtube.com/watch?v=F6u5rhUQ6dU
 
-## Use of AI Tools
+## Development notes
 
-- We used AI tool (mainly ChatGPT) as support for:
-  - Brainstorming possible debugging features based on the Jai talk.
-  - Getting help rephrasing explanations and improving the readability of our report and README.
-  - Double-checking some algorithm choices and complexity explanations.
+We used AI tools to brainstorm debugging features from the Jai talk, improve the report and README, and check our algorithm choices and complexity explanations.
 
-- All main code (registry, inspector, benchmarks, visualizations, and tests) was written, run, and debugged by us. We verified behaviour and performance with our own tests and benchmark scripts.
-
+Our team wrote, ran and debugged the registry, inspector, benchmarks, visualizations and tests. We checked behavior with the [test suite](tests/test_algorithms.py) and measured performance with the [benchmark scripts](benchmarks.py).
 
 All theoretical complexity claims and conclusions are justified by measured data in CSV files and analysis reports.
 
