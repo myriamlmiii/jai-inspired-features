@@ -1,5 +1,9 @@
 # Jai-Inspired Python Implementation of debugging tools
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#debug)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Which traversal used less memory at the same depth? Read the project’s saved timing and memory measurements for depth-first and breadth-first traversal. The results describe the measured setup and can vary across machines.
+
 In this project, we implemented debugging features inspired by Jonathan Blow's Jai programming language. Jai is a new systems programming language created by Jonathan Blow, an independent game developer known for creating games like Braid and The Witness. His work was really impressive and he made us develop interest on game development  . Jai emphasizes fast compile times, better debugging tools, and more control over memory management compared to traditional languages.
 
 We adapted Jai's debugging philosophy to Python by implementing three key features using efficient algorithms. While Python has built-in debugging tools, they often lack the speed and real-time capabilities that Jai provides. Our implementation bridges this gap by using optimized data structures and algorithms to achieve similar functionality in Python.
